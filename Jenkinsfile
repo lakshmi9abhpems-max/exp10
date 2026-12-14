@@ -1,4 +1,3 @@
-
 pipeline {
     agent any
 
@@ -15,12 +14,10 @@ pipeline {
         }
 
         stage('2. Application Build & Test') {
-            steps {
-                bat ' bat 'where python'
-        bat 'python --version'
-        bat 'python app.py''
-            }
-        }
+    steps {
+        bat 'C:\\Users\\student\\AppData\\Local\\Programs\\Python\\Python313\\python.exe'
+    }
+}
 
         stage('3. Build & Tag Docker Image') {
             steps {
